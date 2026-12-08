@@ -1,15 +1,15 @@
 cask "peek" do
-  version "1.7.2"
-  sha256 "e8eb88def930d32d960c0d3a88323945b7a699875b5aaacc9a33d9d1f30fa171"
+  version "1.8.0,54"
+  sha256 "6482f96c1ccb3cd6b6ac216c3fb0b07e7f208c09a785dbb6b3f21f7f5a92e4ce"
 
-  url "https://downloads.peeknotch.com/Peek-#{version}.dmg"
+  url "https://downloads.peeknotch.com/Peek-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Peek"
   desc "Notch control surface for music, timers, meetings and files"
   homepage "https://peeknotch.com/"
 
   livecheck do
     url "https://downloads.peeknotch.com/appcast.xml"
-    strategy :sparkle, &:short_version
+    strategy :sparkle
   end
 
   auto_updates true
