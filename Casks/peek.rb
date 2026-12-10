@@ -1,6 +1,6 @@
 cask "peek" do
-  version "1.8.0,54"
-  sha256 "6482f96c1ccb3cd6b6ac216c3fb0b07e7f208c09a785dbb6b3f21f7f5a92e4ce"
+  version "1.9.0,56"
+  sha256 "db4f77e1f70287b10c37a10eb556a11c419fa646779b7c7e3f34990aa11d2899"
 
   url "https://downloads.peeknotch.com/Peek-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Peek"
