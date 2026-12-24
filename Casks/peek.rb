@@ -1,6 +1,6 @@
 cask "peek" do
-  version "1.10.0,59"
-  sha256 "f8891548eff6f93e6cc196bdc1ed925c8212f16707dc5502daf025e9fe8ded53"
+  version "1.11.0,61"
+  sha256 "195e63150875148c588a4f17dd817caf89236598e4c654be61071e3b5807ed87"
 
   url "https://downloads.peeknotch.com/Peek-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Peek"
@@ -23,8 +23,9 @@ cask "peek" do
   # Left behind on purpose: the Files shelf
   # (~/Library/Application Support/com.innovailabs.peek/Shelf) can hold the
   # only copy of a dropped file, and ~/Library/Application Support/Peek/agents
-  # is the relay ~/.claude/settings.json may still point at. The license and
-  # trial live in the Keychain and on the server, so zap resets neither.
+  # holds the relay and the approval hook ~/.claude/settings.json may still
+  # point at. The license and trial live in the Keychain and on the server, so
+  # zap resets neither.
   zap trash: [
     "~/Library/Application Support/com.innovailabs.peek/com.crashlytics",
     "~/Library/Caches/com.crashlytics.data/com.innovailabs.peek",
